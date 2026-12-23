@@ -71,14 +71,6 @@ const allProjects = [
   technologies: ["Microsoft Excel"],
   githubUrl: "https://github.com/Arvindh99/COVID-19-Dashboard",
   date: "2023"
-},
-{
-  title: "TownCost - Community Cost of Living Tracker",
-  description: "TownCost is a community-driven cost-of-living tracking web application that helps users track their personal expenses, understand average cost of living by country, state and city based on real user-submitted data. The platform aggregates anonymized expense data and provides insights only when enough users contribute, ensuring privacy and reliability. Fully vibe coded.",
-  technologies: ["React", "Vite", "TypeScript", "Shadcn UI", "Tailwind CSS", "Supabase", "Vercel", "Hostinger"],
-  githubUrl: "https://github.com/Arvindh99/TownCost",
-  liveUrl: "https://towncost.in/",
-  date: "2026"
 }];
 
 
